@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 
-# findphotodates.py - Version 1.7.0 (2026-11-01) - By Alan Rockefeller
+# findphotodates.py - Version 1.8.0 (2026-12-17) - By Alan Rockefeller
 # Generates inventory TSV with filepath, date_taken, size, mtime, GPS, location, and content_hash
 # Hashing is off by default for fast indexing. Use --hash sample to enable, or --add-hashes to fill in later.
 
@@ -30,7 +30,7 @@ import string
 import threading
 import types
 
-__version__ = "1.7.0"
+__version__ = "1.8.0"
 
 
 if __name__ == "__main__":
